@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Gym Mowa Website",
+  "description": "A premium, responsive gym website with glassmorphism UI, interactive booking, WhatsApp lead generation, active offers, and reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

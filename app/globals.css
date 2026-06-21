@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #ff0033;
+  --color-brand-orange: #ff6600;
+  --color-brand-dark: #0a0a0a;
+  --color-brand-card: #151515;
+}
+
+.outline-text {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+  color: transparent;
+}
+
+svg {
+  display: inline-block;
+}
